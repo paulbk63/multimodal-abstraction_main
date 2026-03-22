@@ -1,0 +1,13 @@
+Found 1 table(s)
+
+Page 1, Index 0
+Columns: ['Model Params MMLU (%) HumanEval', '(%)', 'MT-Bench', 'In', '$/1M', 'Out', '$/1M']
+Row count: 6
+  Row 0: {'Model Params MMLU (%) HumanEval': 'GPT-4o', '(%)': '~200B', 'MT-Bench': '88.7', 'In': '90.2', '$/1M': '$15.00', 'Out': '$5.00'}
+  Row 1: {'Model Params MMLU (%) HumanEval': 'Claude 3.5 S.', '(%)': '~70B', 'MT-Bench': '88.3', 'In': '92.0', '$/1M': '$15.00', 'Out': '$3.00'}
+  Row 2: {'Model Params MMLU (%) HumanEval': 'Gemini 1.5 Pro', '(%)': '~340B', 'MT-Bench': '85.9', 'In': '84.1', '$/1M': '$10.50', 'Out': '$3.50'}
+  Row 3: {'Model Params MMLU (%) HumanEval': 'Llama 3.1 405B', '(%)': '405B', 'MT-Bench': '87.3', 'In': '89.0', '$/1M': '$2.70', 'Out': '$2.70'}
+  Row 4: {'Model Params MMLU (%) HumanEval': 'Mistral Large', '(%)': '123B', 'MT-Bench': '81.2', 'In': '80.0', '$/1M': '$9.00', 'Out': '$3.00'}
+  Row 5: {'Model Params MMLU (%) HumanEval': 'Qwen2.5 72B', '(%)': '72B', 'MT-Bench': '84.1', 'In': '83.0', '$/1M': '$1.60', 'Out': '$1.20'}
+Stats: {'MT-Bench': {'count': 6, 'min': 81.2, 'max': 88.7, 'mean': 85.92, 'sum': 515.5}, 'In': {'count': 6, 'min': 80.0, 'max': 92.0, 'mean': 86.38, 'sum': 518.3}}
+
